@@ -122,6 +122,15 @@ Therefore naming is enforced via:
 
 ---
 
+## Case Study
+
+The following document shows how the principles described
+in this guide are applied to a real, publicly available output.
+
+- [Portfolio Site Design](PORTFOLIO_SITE_AS_CASE_STUDY.md)
+
+---
+
 ## 9. Update policy
 - This guide changes rarely.
 - Update only when the operating method changes.
